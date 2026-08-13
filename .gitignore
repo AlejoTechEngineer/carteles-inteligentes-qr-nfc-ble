@@ -1,0 +1,16 @@
+# Word documents (editables) - no se suben, solo el PDF final
+*.docx
+
+# Enunciado / actividad original - solo debe quedarse en local
+colgii56t3act.docx
+
+# Archivos temporales
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Dependencias (por si aplica en el futuro)
+node_modules/
+
+# Scripts intermedios de generación de documentos
+*.js
